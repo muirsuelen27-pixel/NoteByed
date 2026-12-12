@@ -1,0 +1,25 @@
+{
+  "name": "foodmap",
+  "version": "1.0.0",
+  "description": "DemostraciÃ³n independiente de Food MAP con catÃ¡logo, carrito y pedidos simulados",
+  "scripts": {
+    "test": "node --test tests/unit.test.mjs && playwright test",
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build-pages.mjs && node scripts/build.mjs",
+    "test:unit": "node --test tests/unit.test.mjs",
+    "test:e2e": "playwright test",
+    "audit": "node scripts/audit.mjs",
+    "format": "prettier --write *.html css/*.css js/*.js data/*.json scripts/*.mjs tests/*.mjs playwright.config.mjs package.json"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@playwright/test": "^1.66.0",
+    "lighthouse": "^13.8.0",
+    "prettier": "^3.10.2"
+  },
+  "private": true
+}

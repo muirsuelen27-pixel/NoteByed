@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="es-CR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#080808" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta
+      name="description"
+      content="Una propuesta independiente de experiencia gastronómica digital para Food MAP. Conocé la dirección visual y el concepto."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta property="og:title" content="Nuestro concepto — Food MAP | Demo" />
+    <meta
+      property="og:description"
+      content="Una propuesta independiente de experiencia gastronómica digital para Food MAP. Conocé la dirección visual y el concepto."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CR" />
+    <meta property="og:image" content="assets/images/burger-1200.webp" />
+    <title>Nuestro concepto — Food MAP | Demo</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link
+      rel="preload"
+      href="assets/fonts/barlow-condensed-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/dm-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <script src="js/app.js" type="module"></script>
+  </head>
+  <body data-page="about.html">
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" title="Ir al inicio"
+          ><img src="assets/branding/mark.svg" alt="" width="41" height="48" />
+          <div class="wordmark">FOOD <span>MAP</span><small>EL MAPA DEL ANTOJO</small></div></a
+        >
+        <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a><a href="menu.html">El menú</a
+          ><a href="about.html" aria-current="page">Nuestro concepto</a
+          ><a href="contact.html">Encontranos</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="cart-trigger"
+            data-open-cart
+            type="button"
+            aria-label="Abrir mi pedido, 0 artículos"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 7h14l1 14H4L5 7Z" />
+              <path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg
+            ><span>Mi pedido</span><span class="cart-count" data-cart-count>0</span></button
+          ><button
+            id="nav-toggle"
+            class="nav-toggle"
+            type="button"
+            aria-controls="main-nav"
+            aria-expanded="false"
+            aria-label="Abrir o cerrar navegación"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <path d="M4 8h16M4 16h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+    <noscript
+      ><div class="noscript-note">
+        Para explorar el catálogo interactivo y simular un pedido, activá JavaScript. Esta
+        demostración no recibe pedidos reales.
+      </div></noscript
+    >
+    <main id="main">
+      <section class="page-intro">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="index.html">Inicio</a><span>/</span><span>Nuestro concepto</span>
+          </div>
+          <div class="eyebrow">La idea detrás del mapa</div>
+          <h1>Calle, carácter.<br /><span class="gold">Y mucho sabor.</span></h1>
+          <p>
+            Una interpretación digital del universo Food MAP: antojos, inspiración mexicana y el
+            espíritu de la comida callejera.
+          </p>
+        </div>
+      </section>
+      <div class="demo-ribbon">
+        CONCEPTO INDEPENDIENTE · Imágenes y precios ilustrativos · No es el sitio oficial de Food
+        MAP.
+      </div>
+      <section class="container editorial-intro">
+        <div class="editorial-grid">
+          <div data-reveal>
+            <div class="eyebrow">Un concepto para explorar</div>
+            <h2>Los buenos planes<br />se encuentran<br />en el camino.</h2>
+            <p>
+              El nombre Food MAP invita a recorrer sabores. Esta propuesta convierte esa idea en una
+              experiencia: explorar el menú, descubrir combinaciones y preparar un pedido a tu
+              ritmo.
+            </p>
+            <p>
+              Negro profundo, amarillo cálido y fotografía protagonista. Una identidad conceptual
+              que conecta el carácter urbano con la calidez de compartir algo rico.
+            </p>
+          </div>
+          <img
+            data-reveal
+            src="assets/images/tacos-900.webp"
+            width="900"
+            height="900"
+            loading="lazy"
+            alt="Tacos, cilantro y limón: fotografía ilustrativa de sabores mexicanos"
+          />
+        </div>
+      </section>
+      <section class="container principles" aria-label="Principios del concepto">
+        <div data-reveal>
+          <span>01</span>
+          <h3>El antojo al centro.</h3>
+          <p>
+            Fotografías grandes, detalles claros y un menú que te ayuda a elegir sin complicaciones.
+          </p>
+        </div>
+        <div data-reveal>
+          <span>02</span>
+          <h3>Una ruta a tu medida.</h3>
+          <p>Hamburguesas, comida mexicana y antojitos reunidos en una experiencia cercana.</p>
+        </div>
+        <div data-reveal>
+          <span>03</span>
+          <h3>Del menú a la conversación.</h3>
+          <p>
+            Una forma de preparar y revisar tu selección que podría complementar un catálogo de
+            WhatsApp.
+          </p>
+        </div>
+      </section>
+      <section class="container about-disclosure">
+        <h2>Una propuesta, con toda claridad.</h2>
+        <p>
+          Esta es una demostración independiente, sin autorización oficial del restaurante. La
+          identidad gráfica es conceptual. No se afirman historias empresariales, premios,
+          testimonios ni características de servicio no verificadas.
+        </p>
+        <p>
+          Las capturas del catálogo mencionadas en el encargo no estaban disponibles en el proyecto.
+          Los nombres y la información de referencia proceden del encargo; las fotografías, recetas
+          y precios son ilustrativos. La información comercial debe validarse con el propietario.
+        </p>
+        <a href="menu.html" class="text-link"
+          >Explorar la demostración
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+        ></a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="brand" href="index.html" title="Ir al inicio"
+              ><img src="assets/branding/mark.svg" alt="" width="41" height="48" />
+              <div class="wordmark">FOOD <span>MAP</span><small>EL MAPA DEL ANTOJO</small></div></a
+            >
+            <p>Una ruta entre hamburguesas, antojos y sabores de México.</p>
+          </div>
+          <div class="footer-column">
+            <h3>Explorá</h3>
+            <a href="menu.html">El menú</a><a href="index.html#combo">Combo de demostración</a
+            ><a href="about.html">Nuestro concepto</a><a href="contact.html">Encontranos</a>
+          </div>
+          <div class="footer-column">
+            <h3>El punto de encuentro</h3>
+            <p data-location>San Rafael de Oreamuno, Cartago</p>
+            <p data-hours>10:00 a. m. a 10:00 p. m.</p>
+            <p>Horario de referencia</p>
+          </div>
+          <div class="footer-column">
+            <h3>Sigamos en contacto</h3>
+            <p data-phone>+506 8503-7412</p>
+            <p>Número provisional, por confirmar.</p>
+            <div id="social-links"></div>
+            <a href="contact.html#contact-info">Información de contacto ↗</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            Concepto de demostración independiente. Imágenes y precios ilustrativos. No es el sitio
+            oficial de Food MAP.
+          </p>
+          <span>Diseño & desarrollo · Concepto Food MAP</span>
+        </div>
+        <div class="footer-sign" aria-hidden="true">NOS VEMOS EN EL MAPA.</div>
+      </div>
+    </footer>
+    <div class="mobile-order-bar">
+      <a href="menu.html"
+        >Ver menú
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M5 12h14m-6-6 6 6-6 6" /></svg></a
+      ><button data-open-cart type="button">
+        <span>Mi pedido <span class="cart-count" data-cart-count>0</span></span
+        ><span data-cart-total>₡0</span>
+      </button>
+    </div>
+
+    <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
+      <div class="cart-shell">
+        <div class="dialog-header">
+          <div>
+            <h2 id="cart-title">Tu próxima parada.</h2>
+            <small>MI PEDIDO · SIMULACIÓN</small>
+          </div>
+          <button class="icon-button" type="button" data-close aria-label="Cerrar pedido">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m6 6 12 12M6 18 18 6" />
+            </svg>
+          </button>
+        </div>
+        <div class="cart-body">
+          <div id="clear-confirm" class="clear-confirm" hidden>
+            <p>¿Querés vaciar el pedido y borrar sus observaciones?</p>
+            <div class="clear-actions">
+              <button type="button" class="text-button" id="clear-cancel">Conservar pedido</button
+              ><button type="button" class="text-button" id="clear-yes">Sí, vaciar</button>
+            </div>
+          </div>
+          <button id="cart-clear" class="text-button" type="button" hidden>Vaciar pedido</button>
+          <div id="cart-empty" class="cart-empty">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 7h14l1 14H4L5 7Z" />
+              <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+            </svg>
+            <h3>El antojo empieza acá.</h3>
+            <p>Elegí algo del menú y armá tu combinación favorita.</p>
+            <a class="button button-dark" href="menu.html"
+              >Explorar menú
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+            ></a>
+          </div>
+          <div id="cart-filled" hidden>
+            <ul id="cart-items" class="cart-list" aria-label="Productos de tu pedido"></ul>
+            <div class="cart-fields">
+              <label for="delivery-option">Modalidad de ejemplo</label
+              ><select id="delivery-option">
+                <option value="pickup">Retiro en local · ejemplo</option>
+                <option value="delivery">Entrega a domicilio · ejemplo</option>
+              </select>
+              <p class="note">
+                Opciones ilustrativas. Disponibilidad, cobertura y costos por confirmar.
+              </p>
+              <label for="order-notes"
+                >¿Algo que debamos saber? <span class="muted">(opcional)</span></label
+              ><textarea
+                id="order-notes"
+                maxlength="500"
+                rows="3"
+                placeholder="Por ejemplo: sin cebolla."
+                aria-describedby="notes-help"
+              ></textarea>
+              <p id="notes-help" class="note">
+                Máximo 500 caracteres. Evitá datos personales; se guarda solo en este navegador.
+              </p>
+            </div>
+            <div class="cart-summary">
+              <span>Total estimado</span><strong data-cart-total>₡0</strong>
+            </div>
+            <p class="checkout-note">
+              Precios de demostración. Sin cobro. No incluye entrega ni cargos por confirmar.
+            </p>
+            <button id="preview-order" class="button button-gold full-width" type="button">
+              Revisar mi pedido
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </button>
+            <p class="cart-footer-note">Vas a ver una vista previa. No se enviará ningún pedido.</p>
+          </div>
+          <p id="storage-note" class="storage-note" hidden>
+            Tu navegador no permite guardar el pedido. Se conservará solo mientras esta página
+            permanezca abierta.
+          </p>
+          <p id="cart-status" class="sr-only" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="preview-dialog" aria-labelledby="preview-title">
+      <div class="dialog-header">
+        <div>
+          <h2 id="preview-title">Antes del primer bocado.</h2>
+          <small>CONFIRMACIÓN DEL PEDIDO</small>
+        </div>
+        <button class="icon-button" type="button" data-close aria-label="Cerrar vista previa">
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m6 6 12 12M6 18 18 6" />
+          </svg>
+        </button>
+      </div>
+      <div class="preview-body">
+        <p class="notice">
+          Estás en una simulación. Revisá el resumen y copialo si querés conservarlo. No se
+          contactará al restaurante.
+        </p>
+        <label for="order-message" class="sr-only">Mensaje de pedido de demostración</label
+        ><textarea id="order-message" readonly spellcheck="false"></textarea>
+        <div class="preview-actions">
+          <button id="copy-order" class="button button-gold" type="button">Copiar pedido</button
+          ><button class="button button-dark" type="button" data-close>Volver a editar</button
+          ><a
+            id="whatsapp-link"
+            class="button button-gold"
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+            >Abrir WhatsApp</a
+          >
+        </div>
+        <p id="preview-status" class="preview-status" role="status"></p>
+      </div>
+    </dialog>
+    <dialog id="product-dialog" class="product-dialog" aria-labelledby="detail-title">
+      <button class="icon-button detail-close" data-close type="button" aria-label="Cerrar detalle">
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m6 6 12 12M6 18 18 6" />
+        </svg>
+      </button>
+      <div class="product-detail-layout">
+        <img id="detail-image" class="detail-photo" width="600" height="700" alt="" />
+        <div class="detail-info">
+          <div id="detail-category" class="eyebrow"></div>
+          <h2 id="detail-title"></h2>
+          <p id="detail-description"></p>
+          <strong id="detail-price" class="detail-price"></strong
+          ><span class="note">Precio ilustrativo de demostración</span>
+          <div class="detail-controls">
+            <label for="detail-quantity">Cantidad</label>
+            <div class="quantity">
+              <button type="button" data-detail-step="-1" aria-label="Reducir cantidad">−</button
+              ><input
+                id="detail-quantity"
+                type="number"
+                value="1"
+                min="1"
+                max="99"
+                inputmode="numeric"
+              /><button type="button" data-detail-step="1" aria-label="Aumentar cantidad">+</button>
+            </div>
+          </div>
+          <button type="button" id="detail-add" class="button button-gold">
+            Agregar a mi pedido
+          </button>
+          <p class="notice">
+            Fotografía y receta ilustrativas. Ingredientes, porción, alérgenos y disponibilidad
+            deben confirmarse con el establecimiento.
+          </p>
+          <p id="detail-additional" class="notice" hidden>
+            Ejemplo adicional: este producto no está confirmado en el catálogo del restaurante.
+          </p>
+        </div>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div id="app-status" class="sr-only" role="status"></div>
+  </body>
+</html>
